@@ -2,7 +2,10 @@ import Link from "next/link";
 import Image from "next/image";
 import styles from "./Footer.module.scss";
 
-const footerLinks = [{ label: "Privacy Policy", href: "/baseerah/privacy" }];
+const footerLinks = [
+  { label: "Privacy Policy", href: "/baseerah/privacy" },
+  { label: "Delete Account", href: "/delete-account" },
+];
 
 export async function Footer() {
   return (
