@@ -74,8 +74,9 @@ const PrivacyPolicy = () => {
           </LegalContent.Heading>
 
           <LegalContent.P>
-            If you create an account or sign in using Google, we may process
-            information associated with your authentication, including:
+            If you create an account or sign in using Google, we collect the
+            profile information needed to create and identify your Baseerah
+            profile, including:
           </LegalContent.P>
 
           <LegalContent.Ul>
@@ -84,15 +85,19 @@ const PrivacyPolicy = () => {
               authentication provider.
             </LegalContent.Li>
             <LegalContent.Li>
-              Google account identifier used to identify your account.
-            </LegalContent.Li>
-            <LegalContent.Li>
-              Profile information made available through Google Sign-In.
-            </LegalContent.Li>
-            <LegalContent.Li>
-              Authentication tokens required to maintain your session.
+              Your Google profile information made available to us when you
+              choose Google Sign-In. We use it to authenticate you and set up
+              your Baseerah profile.
             </LegalContent.Li>
           </LegalContent.Ul>
+
+          <LegalContent.P>
+            We store your name, email address, and profile picture on our
+            backend to create and identify your Baseerah profile. We do not
+            currently use these profile details for advertising, profiling, or
+            any purpose unrelated to providing your Baseerah account and
+            services.
+          </LegalContent.P>
 
           <LegalContent.Heading as="h3">
             2.2 Quran and Reading Activity
@@ -106,7 +111,7 @@ const PrivacyPolicy = () => {
 
           <LegalContent.Ul>
             <LegalContent.Li>
-              Favorite Ayahs, Surahs, and other saved content.
+              Favorite Ayahs (verses), Surahs, and Duas.
             </LegalContent.Li>
             <LegalContent.Li>
               Reading progress and selected Quran content.
@@ -120,10 +125,14 @@ const PrivacyPolicy = () => {
           </LegalContent.Ul>
 
           <LegalContent.P>
-            Some Quran content, translations, and reading data may be cached
-            locally on your device to support offline access. Where account
-            synchronization is available, selected user data, such as favorites,
-            may also be processed by our backend services.
+            Quran content and related information may be cached locally on your
+            device to support offline access. When you sign in or register with
+            Google, your saved Ayahs (verses), Surahs, and Duas can be
+            synchronized with our backend and associated with your account. This
+            allows you to access your saved content when you sign in on another
+            supported device or reinstall the app. We use this saved content to
+            provide the cloud backup and synchronization feature; we do not
+            currently use it for unrelated purposes.
           </LegalContent.P>
 
           <LegalContent.Heading as="h3">
@@ -132,8 +141,9 @@ const PrivacyPolicy = () => {
 
           <LegalContent.P>
             Baseerah may request access to your device location to provide
-            location-dependent features, including prayer timings and related
-            Islamic reminders.
+            location-dependent features, including local prayer timings and the
+            in-app compass feature. Location permission is used to support these
+            features and is not required to create a Baseerah account.
           </LegalContent.P>
 
           <LegalContent.P>
@@ -148,14 +158,16 @@ const PrivacyPolicy = () => {
           </LegalContent.Heading>
 
           <LegalContent.P>
-            If you enable notifications, Baseerah may schedule and deliver
-            reminders such as Verse of the Day, prayer notifications, and other
-            reminders you choose to receive.
+            If you grant notification permission, Baseerah may send
+            notifications for features such as prayer-time reminders, alarms,
+            Verse of the Day, and other app reminders or purposes related to the
+            features you use. You can manage notification permission and
+            notification preferences through your device and app settings.
           </LegalContent.P>
 
           <LegalContent.P>
             Notification preferences and scheduling information may be stored
-            locally on your device to manage scheduled notifications.
+            locally on your device to manage scheduled notifications and alarms.
           </LegalContent.P>
 
           <LegalContent.Heading as="h3">
@@ -205,16 +217,20 @@ const PrivacyPolicy = () => {
               Providing Quran text, translations, Tafsir, and footnotes.
             </LegalContent.Li>
             <LegalContent.Li>
-              Saving and synchronizing favorites where supported.
+              Saving and synchronizing your favorite Ayahs, Surahs, and Duas
+              with your account so that your saved content is available across
+              supported devices.
             </LegalContent.Li>
             <LegalContent.Li>
               Maintaining reading preferences and app functionality.
             </LegalContent.Li>
             <LegalContent.Li>
-              Calculating location-dependent prayer timings.
+              Providing location-dependent features, including prayer timings
+              and the in-app compass.
             </LegalContent.Li>
             <LegalContent.Li>
-              Scheduling and delivering requested notifications.
+              Scheduling and delivering notifications, prayer reminders, alarms,
+              Verse of the Day, and other reminders you enable.
             </LegalContent.Li>
             <LegalContent.Li>
               Maintaining application security and preventing misuse.
@@ -268,9 +284,18 @@ const PrivacyPolicy = () => {
           <LegalContent.P>
             Local application data is stored within the app&apos;s private
             storage area. Removing the application may remove locally stored
-            application data. Information synchronized with our backend may
-            remain associated with your account until it is deleted in
+            application data. Information synchronized with our backend,
+            including your account profile details and saved Ayahs, Surahs, and
+            Duas, may remain associated with your account until it is deleted in
             accordance with our retention practices.
+          </LegalContent.P>
+
+          <LegalContent.P>
+            Our backend currently stores your name, email address, and profile
+            picture for your Baseerah profile, along with the saved Quran
+            content you choose to synchronize (such as favorite Ayahs, Surahs,
+            and Duas). We do not currently store your device location as part of
+            your Baseerah account profile.
           </LegalContent.P>
         </LegalContent>
 
@@ -290,10 +315,16 @@ const PrivacyPolicy = () => {
           </LegalContent.Heading>
 
           <LegalContent.P>
-            We use Google authentication to allow users to sign in. When you
-            choose Google Sign-In, Google processes your authentication
-            information under its own privacy policy. We receive the information
-            required to verify your identity and manage your Baseerah account.
+            We use Google Sign-In so you can create or access a Baseerah
+            account. When you choose Google Sign-In, Google processes your
+            authentication information under its own privacy policy. We receive
+            your name, email address, and profile picture to set up and identify
+            your Baseerah profile. Creating an account also allows you to save
+            your favorite Ayahs, Surahs, and Duas to our backend so your saved
+            Quran content can be synchronized and accessed across supported
+            devices. We currently use your profile details to provide and
+            identify your account, and your saved content to provide this
+            synchronization feature.
           </LegalContent.P>
 
           <LegalContent.P>
@@ -343,22 +374,27 @@ const PrivacyPolicy = () => {
           </LegalContent.Heading>
 
           <LegalContent.P>
-            Baseerah may request certain device permissions to provide optional
-            application features.
+            Baseerah may request device permissions to provide features you
+            choose to use. We request location permission for location-dependent
+            features such as prayer timings and the in-app compass. We request
+            notification permission so the app can deliver prayer notifications,
+            alarms, Verse of the Day, and other relevant reminders.
           </LegalContent.P>
 
           <LegalContent.Ul>
             <LegalContent.Li>
-              <strong>Location:</strong> Used for location-dependent features
-              such as prayer timings.
+              <strong>Location:</strong> Used to support location-dependent
+              features, including prayer timings and the in-app compass.
             </LegalContent.Li>
             <LegalContent.Li>
-              <strong>Notifications:</strong> Used to deliver reminders,
-              including Verse of the Day and prayer-related notifications.
+              <strong>Notifications:</strong> Used to deliver prayer
+              notifications, alarms, Verse of the Day, and other reminders
+              related to the features you use.
             </LegalContent.Li>
             <LegalContent.Li>
-              <strong>Scheduled alarms:</strong> Used where supported by the
-              device to deliver notifications at scheduled times.
+              <strong>Scheduled alarms:</strong> Used where supported by your
+              device to deliver notifications and reminders at the times you
+              have selected.
             </LegalContent.Li>
           </LegalContent.Ul>
 
@@ -384,7 +420,8 @@ const PrivacyPolicy = () => {
             <LegalContent.Li>
               <strong>Service providers:</strong> Providers that support
               authentication, hosting, databases, infrastructure, and
-              application functionality.
+              application functionality. They may process information only as
+              needed to provide those services on our behalf.
             </LegalContent.Li>
             <LegalContent.Li>
               <strong>Content providers:</strong> External services required to
