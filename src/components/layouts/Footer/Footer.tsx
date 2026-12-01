@@ -5,6 +5,7 @@ import styles from "./Footer.module.scss";
 const footerLinks = [
   { label: "Privacy Policy", href: "/baseerah/privacy" },
   { label: "Delete Account", href: "/baseerah/delete-account" },
+  { label: "Terms of Service", href: "/baseerah/terms" },
 ];
 
 export async function Footer() {
